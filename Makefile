@@ -10,10 +10,10 @@ lint:
 	uv run ruff format --check .
 
 typecheck:
-	uv run mypy .
+	uv run python -m mypy .
 
 test:
-	uv run pytest
+	uv run python -m pytest
 
 check: lint typecheck test
 
